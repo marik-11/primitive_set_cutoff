@@ -1,6 +1,6 @@
 # The sharp cutoff for the Erdős sum of a primitive set
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25725038.svg)](https://doi.org/10.5281/zenodo.25725038)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25725038.svg)](https://doi.org/10.5281/zenodo.25725038) [![Hexagon](https://img.shields.io/badge/Hexagon-2612.10552-%23006F73)](https://hexagonmath.org/2612.10552)
 
 This repository contains the Python and C++ verification programs, coefficient tables and computation logs accompanying the paper:
 
