@@ -1,5 +1,7 @@
 # The sharp cutoff for the Erdős sum of a primitive set
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25725038.svg)](https://doi.org/10.5281/zenodo.25725038)
+
 This repository contains the Python and C++ verification programs, coefficient tables and computation logs accompanying the paper:
 
 **Mark Kim, "The sharp cutoff for the Erdős sum of a primitive set" (December 28, 2026).**
