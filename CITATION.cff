@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the paper associated with this verification package."
+title: "The sharp cutoff for the Erdős sum of a primitive set: verification package"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Mark
+repository-code: "https://github.com/marik-11/primitive_set_cutoff"
+preferred-citation:
+  type: generic
+  title: "The sharp cutoff for the Erdős sum of a primitive set"
+  authors:
+    - family-names: Kim
+      given-names: Mark
+  year: 2026
+  notes: "Preprint, December 28, 2026."

@@ -1,0 +1,7 @@
+4239 prime powers, shift in units of 10^-36: 10600671405131886884744235606285037033
+Lower bound for 1000 f(N_3): 1016
+97 network(s) verified, 610 labels each, last demand 4087296025850189
+High networks: sum of sink capacities 321311382950191801
+Low network: 858 smooth parts, 536 rough parts, 459880 labels
+1 network(s) verified, 459880 labels each, last demand 156533858399688
+All checks passed.
